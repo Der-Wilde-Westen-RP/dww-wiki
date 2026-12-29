@@ -48,15 +48,13 @@ pageClass: toc-plain
 
 1. Aussagen, welche nicht ins Rollenspiel passen (z.B. „Ich bin mal in Gedanken“) sind nicht zulässig.
 
-2. Pferde und Kutschen dürfen ausschließlich in der Nähe von Ställen oder beim Logout an geeigneter Stelle weggeschickt werden. Diese dürfen anschließend ausschließlich an der Stelle wieder gerufen werden, an welcher diese weggeschickt wurden. Zudem müssen Kutschen und Pferden in Bezug auf die Geschwindigkeit / Reitverhalten realistisch verwendet werden.
+2. Das absichtliche Entfernen oder Flüchten aus der laufenden Roleplay-Situation (z.B. mit ALT F4) ist verboten. Darunter fällt auch das Fernbleiben nach einem Restart.
 
-3. Das absichtliche Entfernen oder Flüchten aus der laufenden Roleplay-Situation (z.B. mit ALT F4) ist verboten. Darunter fällt auch das Fernbleiben nach einem Restart.
+3. Die Ausnutzung von technischen Problemen eines anderen Spielers ist nicht zulässig. Die Wartezeit beim Verschwinden eines Spielers beträgt 15 Minuten. Der Betroffene darf andere an der Situation beteiligte via Discord / Teamspeak informieren, dann entfällt die Wartezeit.
 
-4. Die Ausnutzung von technischen Problemen eines anderen Spielers ist nicht zulässig. Die Wartezeit beim Verschwinden eines Spielers beträgt 15 Minuten. Der Betroffene darf andere an der Situation beteiligte via Discord / Teamspeak informieren, dann entfällt die Wartezeit.
+4.  Übermäßige und/oder unlogische Nutzung von Spielmechaniken oder charakteruntreue Handlungen sind nicht gestattet (z.B. Reitgeschwindigkeit, Große Mengen an NPCs verkaufen, Herstellungsmengen, Pferdetraining, etc.).
 
-5. Übermäßige und/oder unlogische Nutzung von Spielmechaniken, bspw. der Verkauf von extrem großen Warenmengen an NPCs oder ähnliches sind nicht erlaubt. Dazu gehört auch das unverhältnismäßige Training von Pferden oder Herstellen von Items.
-
-6. Das temporäre Abnehmen von Items aus dem Inventar einer bewusstlosen Person, um so die Möglichkeit zu geben ohne Item-Verluste zu respawnen, ist verboten.
+5.  Das temporäre Abnehmen von Items aus dem Inventar einer bewusstlosen Person, um so die Möglichkeit zu geben ohne Item-Verluste zu respawnen, ist verboten.
 
 ## §4 Power Roleplay
 
